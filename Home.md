@@ -43,4 +43,5 @@ We intend on utilizing the Google Cloud Platform in order to host our website an
 The GUI will be built using Bootstrap. Bootstrap is a front-end framework that we utilize in order to develop a smooth, responsive, and mobile-first front end. Bootstrap provides developers with templates for buttons, navigation, typography, and other interface components.
 
 Other
-This page will periodically be updated as time goes on in order to provide documentation of our progress in developing JobsNMore. Screenshot_2023-02-16_at_4.07.48_PM
+This page will periodically be updated as time goes on in order to provide documentation of our progress in developing JobsNMore. 
+![image](https://github.com/bobo-1232/JobsNmore/assets/92992248/6d2ce913-9b5e-439b-9614-d2e9b1f7751b)
